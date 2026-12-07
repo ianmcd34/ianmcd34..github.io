@@ -47,7 +47,7 @@
         <input type="range"  id="diff" name="diff" min="2" max="10">
         <input type="button" value="Submit" onclick="difficulty(event)">
     </form>
-    <img  id="useimage" src="A S Benedict icon - RLH - PRINT - Border.jpg" alt="Benedict" width="300" height="300">
+    <img  id="useimage" src="grandad&grandma.jpg" alt="Mum&Dad" width="300" height="300">
     <table id="phototable" hidden>
         <tr>
             <td id="P_A0" ondragover="allowDrop(event)" ondrop="drop(event)" draggable="true" ondragstart="drag(event)"><canvas id="PC_A0" width="100" height="100"></canvas></td>
@@ -58,7 +58,7 @@
             <td id="P_B1" ondragover="allowDrop(event)" ondrop="drop(event)" draggable="true" ondragstart="drag(event)"><canvas id="PC_B1" width="100" height="100"></canvas></td>
         </tr>
     </table>
-    <img hidden id="useimage" src="A S Benedict icon - RLH - PRINT - Border.jpg" alt="Benedict" width="90" height="90">
+    <img hidden id="useimage" src="granddad&grandma.jpg" alt="Mum&Dad" width="90" height="90">
     <script>
 
         setTimeout(setCanvas, 1000);
@@ -162,7 +162,7 @@
                     tdNode.addEventListener("drop", drop);
                     con=canvasNode.getContext("2d");
                     con.translate(-side*j1, -side*i1);
-                    con.scale(500/2515, 500/3264);
+                    con.scale(500/1184, 500/1280);
                     con.drawImage(img,0,0);
 
                     tdNode.appendChild(canvasNode);
